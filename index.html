@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#176b50">
+  <meta name="description" content="SIBUDI — Sistem Buku Digital untuk pencatatan keuangan UMKM yang sederhana, tertib, dan siap berkembang.">
+  <title>SIBUDI — Sistem Buku Digital</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/logosibudi.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><img src="assets/logosibudi.png" alt="Logo SIBUDI"><span class="demo-tag">DEMO</span></div>
+    <div class="profile-mini"><div class="avatar">AR</div><div><b>Andi Retail</b><small>Usaha Mikro • Pemilik</small></div></div>
+    <nav class="side-nav">
+      <button class="nav-item active" data-page="dashboard"><span>⌂</span> Ringkasan</button>
+      <button class="nav-item" data-page="transactions"><span>⇄</span> Transaksi</button>
+      <button class="nav-item" data-page="wallets"><span>▣</span> Tiga Kantong</button>
+      <button class="nav-item" data-page="evidence"><span>▤</span> Bukti & Validasi</button>
+      <button class="nav-item" data-page="passport"><span>▧</span> Paspor Usaha</button>
+      <button class="nav-item" data-page="readiness"><span>◈</span> Kesiapan Modal</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="help-card"><span>✦</span><b>Mulai dari yang sederhana</b><p>Catat transaksi hari ini. Kebiasaan kecil membangun usaha yang lebih sehat.</p></div><small> SIBUDI • Demo Interaktif v1.0</small></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuBtn" aria-label="Buka menu">☰</button>
+      <div><div class="eyebrow" id="dateLabel">SISTEM BUKU DIGITAL</div><h1 id="pageTitle">Ringkasan Usaha</h1></div>
+      <div class="top-actions"><button class="icon-btn" id="reminderBtn" title="Pengingat">♧<i></i></button><div class="user-chip"><div class="avatar small">AR</div><span>Andi Retail</span><b>⌄</b></div></div>
+    </header>
+
+    <section class="page active" id="page-dashboard">
+      <div class="welcome"><div><span class="pill light">● USAHA TERPANTAU</span><h2>Selamat datang, Andi! 👋</h2><p>Kelola uang usaha dengan lebih tenang. Satu catatan kecil setiap hari berarti.</p></div><button class="btn btn-white" data-go="transactions">＋ Catat transaksi</button></div>
+      <div class="stat-grid">
+        <article class="stat-card"><div class="stat-top"><span>Total pemasukan</span><span class="stat-icon green">↗</span></div><strong id="totalIn">Rp 8.450.000</strong><small><em class="up">↑ 12,8%</em> dibanding bulan lalu</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Total pengeluaran</span><span class="stat-icon orange">↘</span></div><strong id="totalOut">Rp 3.280.000</strong><small>Termasuk biaya operasional</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Arus kas bersih</span><span class="stat-icon blue">◉</span></div><strong id="netCash">Rp 5.170.000</strong><small>Posisi kas periode ini</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Kelengkapan bukti</span><span class="stat-icon purple">✓</span></div><strong id="evidencePct">76%</strong><small>Transaksi dengan bukti pendukung</small></article>
+      </div>
+      <div class="content-grid">
+        <article class="panel cash-panel"><div class="panel-head"><div><h3>Arus kas usaha</h3><p>Gambaran pemasukan dan pengeluaran</p></div><select id="periodSelect"><option value="month">Bulan ini</option><option value="week">7 hari terakhir</option></select></div><div class="chart-wrap"><div class="chart-y"><span>10 jt</span><span>7,5 jt</span><span>5 jt</span><span>2,5 jt</span><span>0</span></div><div class="chart" id="cashChart"><div class="gridline"></div><div class="gridline"></div><div class="gridline"></div><div class="gridline"></div><div class="bars"><div class="bar-group"><i class="bar income" style="height:66%"></i><i class="bar expense" style="height:28%"></i><small>Jan</small></div><div class="bar-group"><i class="bar income" style="height:74%"></i><i class="bar expense" style="height:35%"></i><small>Feb</small></div><div class="bar-group"><i class="bar income" style="height:57%"></i><i class="bar expense" style="height:26%"></i><small>Mar</small></div><div class="bar-group"><i class="bar income" style="height:84%"></i><i class="bar expense" style="height:39%"></i><small>Apr</small></div><div class="bar-group"><i class="bar income" style="height:72%"></i><i class="bar expense" style="height:31%"></i><small>Mei</small></div><div class="bar-group"><i class="bar income" style="height:91%"></i><i class="bar expense" style="height:42%"></i><small>Jun</small></div></div></div></div><div class="chart-legend"><span><i class="dot income-dot"></i> Pemasukan</span><span><i class="dot expense-dot"></i> Pengeluaran</span></div></article>
+        <article class="panel habit-panel"><div class="panel-head"><div><h3>Bangun kebiasaan baik</h3><p>Progres pencatatan minggu ini</p></div><span class="pill success">4 dari 7 hari</span></div><div class="habit-progress"><div class="ring"><div><b>57%</b><small>konsisten</small></div></div><div class="habit-copy"><b>Terus pertahankan!</b><p>Luangkan 2 menit setiap hari untuk mencatat transaksi.</p><button class="text-btn" data-go="transactions">Mulai mencatat →</button></div></div><div class="week-days"><span class="done">S</span><span class="done">S</span><span class="done">R</span><span class="done">K</span><span>J</span><span> S</span><span> M</span></div></article>
+      </div>
+      <div class="content-grid lower-grid">
+        <article class="panel"><div class="panel-head"><div><h3>Aktivitas terbaru</h3><p>Transaksi yang baru dicatat</p></div><button class="text-btn" data-go="transactions">Lihat semua →</button></div><div class="activity-list" id="recentList"><div class="activity"><span class="activity-icon green">↙</span><div><b>Penjualan harian</b><small>Hari ini • Pemasukan</small></div><strong class="positive">+ Rp 750.000</strong></div><div class="activity"><span class="activity-icon orange">↗</span><div><b>Pembelian bahan baku</b><small>Kemarin • Operasional</small></div><strong>- Rp 325.000</strong></div><div class="activity"><span class="activity-icon blue">↙</span><div><b>Pesanan pelanggan</b><small>24 Des • Pemasukan</small></div><strong class="positive">+ Rp 1.200.000</strong></div></div></article>
+        <article class="panel insight-panel"><div class="insight-icon">✦</div><div><span class="eyebrow">INSIGHT SIBUDI</span><h3>Pisahkan uang pribadi dan usaha</h3><p>Pengambilan pemilik sebaiknya dicatat di Kantong Pribadi, bukan sebagai biaya operasional. Dengan begitu, kondisi usaha lebih mudah dibaca.</p><button class="text-btn" data-go="wallets">Pelajari tiga kantong →</button></div></article>
+      </div>
+    </section>
+
+    <section class="page" id="page-transactions">
+      <div class="page-intro"><div><span class="eyebrow">PENCATATAN HARIAN</span><h2>Transaksi usaha</h2><p>Catat pemasukan dan pengeluaran dengan langkah sederhana.</p></div><button class="btn btn-primary" id="addTransaction">＋ Transaksi baru</button></div>
+      <div class="stat-grid compact"><article class="stat-card"><span>Total transaksi</span><strong id="txCount">12</strong><small>Catatan pada demo ini</small></article><article class="stat-card"><span>Belum ada bukti</span><strong id="missingCount">3</strong><small>Lengkapi jika tersedia</small></article><article class="stat-card"><span>Rata-rata transaksi</span><strong>Rp 320 rb</strong><small>Nilai rata-rata</small></article></div>
+      <article class="panel"><div class="panel-head"><div><h3>Daftar transaksi</h3><p>Riwayat pencatatan keuangan</p></div><div class="filter-row"><input id="txSearch" placeholder="Cari transaksi..."><select id="txFilter"><option value="all">Semua kategori</option><option value="in">Pemasukan</option><option value="out">Pengeluaran</option></select></div></div><div class="table-wrap"><table><thead><tr><th>Transaksi</th><th>Tanggal</th><th>Kategori</th><th>Kantong</th><th>Bukti</th><th>Nominal</th></tr></thead><tbody id="transactionRows"></tbody></table></div></article>
+    </section>
+
+    <section class="page" id="page-wallets">
+      <div class="page-intro"><div><span class="eyebrow">BEHAVIORAL BOOKKEEPING</span><h2>Tiga kantong keuangan</h2><p>Pisahkan aliran uang agar keputusan usaha lebih terarah.</p></div></div>
+      <div class="wallet-grid">
+        <article class="wallet-card business-wallet"><div class="wallet-symbol">▣</div><span class="pill light">01 • OPERASIONAL</span><h3>Kantong Usaha</h3><p>Seluruh aktivitas inti bisnis dan kewajiban usaha.</p><strong id="businessBalance">Rp 4.250.000</strong><small>Saldo tercatat</small><ul><li>Pemasukan dan penjualan</li><li>Modal dan bahan baku</li><li>Biaya operasional & pajak</li></ul><button class="btn btn-white" data-wallet="usaha">Lihat aktivitas</button></article>
+        <article class="wallet-card personal-wallet"><div class="wallet-symbol">♡</div><span class="pill light">02 • PEMILIK</span><h3>Kantong Pribadi</h3><p>Catat pengambilan uang usaha untuk pemilik atau keluarga (prive).</p><strong id="personalBalance">Rp 850.000</strong><small>Total pengambilan bulan ini</small><ul><li>Prive pemilik</li><li>Kebutuhan keluarga</li><li>Bukan biaya operasional</li></ul><button class="btn btn-white" data-wallet="pribadi">Lihat aktivitas</button></article>
+        <article class="wallet-card reserve-wallet"><div class="wallet-symbol">✧</div><span class="pill light">03 • MASA DEPAN</span><h3>Kantong Cadangan</h3><p>Alokasi untuk menjaga ketahanan dan pertumbuhan usaha.</p><strong id="reserveBalance">Rp 1.200.000</strong><small>Saldo alokasi</small><ul><li>Dana darurat</li><li>Pengembangan usaha</li><li>Antisipasi kebutuhan mendatang</li></ul><button class="btn btn-white" data-wallet="cadangan">Lihat aktivitas</button></article>
+      </div>
+      <div class="notice"><span>ⓘ</span><p><b>Prinsip sederhana:</b> pengambilan uang oleh pemilik tidak sama dengan biaya operasional. Pisahkan pencatatannya agar laba dan kondisi kas usaha tidak bias.</p></div>
+    </section>
+
+    <section class="page" id="page-evidence">
+      <div class="page-intro"><div><span class="eyebrow">EVIDENCE-BASED BOOKKEEPING</span><h2>Bukti & validasi transaksi</h2><p>Catatan yang baik didukung bukti yang dapat ditelusuri.</p></div><button class="btn btn-primary" id="scanBtn">▣ Simulasi QR validasi</button></div>
+      <div class="evidence-steps"><div class="step"><span>1</span><b>Catatan mandiri</b><small>Transaksi dicatat oleh pemilik usaha.</small></div><div class="step"><span>2</span><b>Bukti pendukung</b><small>Nota, foto, atau bukti transfer.</small></div><div class="step"><span>3</span><b>Terkonfirmasi</b><small>Dikonfirmasi pihak terkait.</small></div></div>
+      <div class="content-grid"><article class="panel"><div class="panel-head"><div><h3>Status dokumentasi</h3><p>Kualitas bukti transaksi dalam pencatatan</p></div></div><div class="evidence-summary"><div class="big-percent">76<small>%</small></div><div class="progress-track"><i style="width:76%"></i></div><p>9 dari 12 transaksi telah memiliki bukti pendukung atau konfirmasi.</p></div><div class="legend-list"><div><i class="status-dot self"></i> Catatan mandiri <b>3</b></div><div><i class="status-dot proof"></i> Bukti pendukung <b>6</b></div><div><i class="status-dot confirmed"></i> Terkonfirmasi <b>3</b></div></div></article>
+      <article class="panel qr-panel"><div class="qr-art"><div class="qr-corners">▣</div><div class="qr-center">S</div></div><div><span class="eyebrow">VALIDASI DUA ARAH</span><h3>Konfirmasi bersama pemasok</h3><p>Buat tautan/QR konfirmasi transaksi yang dapat dibuka pemasok tanpa wajib memasang aplikasi.</p><button class="btn btn-primary" id="createQr">Buat QR demo</button></div></article></div>
+      <article class="panel"><div class="panel-head"><div><h3>Daftar bukti transaksi</h3><p>Contoh status dokumentasi</p></div></div><div class="table-wrap"><table><thead><tr><th>Nama transaksi</th><th>Nominal</th><th>Status</th><th>Aksi</th></tr></thead><tbody id="evidenceRows"></tbody></table></div></article>
+    </section>
+
+    <section class="page" id="page-passport">
+      <div class="page-intro"><div><span class="eyebrow">PASPOR JEJAK USAHA</span><h2>Kenali kondisi usahamu</h2><p>Ringkasan digital aktivitas keuangan yang lebih terstruktur dan transparan.</p></div><button class="btn btn-primary" id="exportBtn">↓ Ekspor PDF</button></div>
+      <div class="passport-hero"><div class="passport-seal">S<span>✓</span></div><div><span class="pill light">PROFIL USAHA • DEMO</span><h2>Andi Retail</h2><p>Perdagangan eceran • Usaha Mikro • Terdaftar di SIBUDI</p></div><div class="passport-score"><small>KELENGKAPAN DATA</small><b>76<small>/100</small></b></div></div>
+      <div class="stat-grid"><article class="stat-card"><span>Pemasukan</span><strong>Rp 8,45 jt</strong><small>Periode berjalan</small></article><article class="stat-card"><span>Pengeluaran</span><strong>Rp 3,28 jt</strong><small>Periode berjalan</small></article><article class="stat-card"><span>Arus kas bersih</span><strong>Rp 5,17 jt</strong><small>Surplus</small></article><article class="stat-card"><span>Pengambilan pemilik</span><strong>Rp 850 rb</strong><small>Dicatat terpisah</small></article></div>
+      <div class="content-grid"><article class="panel"><h3>Informasi yang tercatat</h3><div class="passport-list"><div><span>✓</span> Ringkasan pemasukan & pengeluaran</div><div><span>✓</span> Arus kas usaha</div><div><span>✓</span> Pola penjualan</div><div><span>✓</span> Biaya utama dan prive</div><div><span>✓</span> Bukti transaksi</div><div><span>!</span> Kewajiban usaha (perlu dilengkapi)</div></div></article><article class="panel"><h3>Transparansi data</h3><p class="muted">Paspor usaha dapat dibagikan kepada pihak yang dipilih pemilik untuk membantu proses konsultasi atau pengajuan pembiayaan.</p><div class="share-box"><span>sibudi.demo/paspor/andi-retail</span><button class="btn btn-outline" id="copyLink">Salin tautan</button></div><small class="muted">Demo: data tersimpan hanya di perangkat ini.</small></article></div>
+    </section>
+
+    <section class="page" id="page-readiness">
+      <div class="page-intro"><div><span class="eyebrow">SMART ANALYTICAL READINESS</span><h2>Kesiapan mengajukan modal</h2><p>Simulasikan kemampuan usaha menghadapi kewajiban pembiayaan.</p></div><span class="pill success">SIMULASI EDUKATIF</span></div>
+      <div class="readiness-layout"><article class="panel readiness-score"><span class="eyebrow">SKOR KESIAPAN DEMO</span><div class="score-circle"><b id="scoreValue">72</b><small>/100</small></div><span class="pill success" id="scoreLabel">Cukup siap</span><p id="scoreMessage">Data awal menunjukkan arus kas positif. Lengkapi bukti transaksi dan kewajiban usaha sebelum mengambil keputusan pembiayaan.</p></article>
+      <article class="panel"><div class="panel-head"><div><h3>Parameter usaha</h3><p>Ubah asumsi untuk melihat simulasi</p></div></div><div class="range-field"><div><label for="salesRange">Perubahan penjualan</label><b id="salesVal">0%</b></div><input type="range" id="salesRange" min="-50" max="30" value="0"><div class="range-labels"><span>-50%</span><span>+30%</span></div></div><div class="range-field"><div><label for="costRange">Kenaikan biaya bahan baku</label><b id="costVal">0%</b></div><input type="range" id="costRange" min="0" max="50" value="0"><div class="range-labels"><span>0%</span><span>+50%</span></div></div><div class="range-field"><div><label for="installment">Rencana cicilan per bulan</label><b id="installmentVal">Rp 500.000</b></div><input type="range" id="installment" min="0" max="3000000" step="100000" value="500000"><div class="range-labels"><span>Rp 0</span><span>Rp 3 jt</span></div></div><div class="simulation-result"><span>Estimasi kas setelah cicilan</span><strong id="afterInstallment">Rp 4.670.000</strong><small id="simulationNote">Arus kas simulasi masih positif.</small></div></article></div>
+      <div class="content-grid"><article class="panel"><h3>Aspek yang dianalisis</h3><div class="analysis-list"><div><span>Stabilitas arus kas</span><div class="mini-track"><i style="width:82%"></i></div><b>82%</b></div><div><span>Pola pemasukan</span><div class="mini-track"><i style="width:75%"></i></div><b>75%</b></div><div><span>Biaya operasional</span><div class="mini-track"><i style="width:70%"></i></div><b>70%</b></div><div><span>Kelengkapan bukti</span><div class="mini-track"><i style="width:76%"></i></div><b>76%</b></div></div></article><article class="panel insight-panel"><div class="insight-icon">✦</div><div><span class="eyebrow">REKOMENDASI</span><h3>Perbaiki pencatatan sebelum mengajukan</h3><p>Pastikan arus kas, kewajiban berjalan, dan pengambilan pribadi tercatat. Simulasi ini bukan persetujuan kredit atau penilaian kelayakan dari lembaga keuangan.</p><button class="text-btn" data-go="transactions">Lengkapi transaksi →</button></div></article></div>
+    </section>
+    <footer class="footer">© 2026 SIBUDI • Sistem Buku Digital <span>Data demo • Bukan layanan keuangan atau keputusan kredit</span></footer>
+  </main>
+</div>
+
+<div class="modal-backdrop" id="transactionModal"><div class="modal"><div class="modal-head"><div><span class="eyebrow">CATAT SEKARANG</span><h2>Tambah transaksi</h2></div><button class="close-btn" data-close>×</button></div><form id="transactionForm"><label>Nama transaksi<input name="name" required placeholder="Contoh: Penjualan hari ini"></label><div class="form-two"><label>Jenis<select name="type"><option value="in">Pemasukan</option><option value="out">Pengeluaran</option></select></label><label>Kantong<select name="wallet"><option value="usaha">Kantong Usaha</option><option value="pribadi">Kantong Pribadi (prive)</option><option value="cadangan">Kantong Cadangan</option></select></label></div><div class="form-two"><label>Kategori<select name="category"><option>Penjualan</option><option>Modal</option><option>Bahan baku</option><option>Operasional</option><option>Prive</option><option>Cadangan</option><option>Lainnya</option></select></label><label>Nominal (Rp)<input name="amount" type="number" min="1" required placeholder="750000"></label></div><label>Tanggal<input name="date" type="date" id="txDate" required></label><label>Status bukti<select name="evidence"><option value="self">Catatan mandiri</option><option value="proof">Bukti pendukung</option><option value="confirmed">Terkonfirmasi</option></select></label><div class="modal-actions"><button type="button" class="btn btn-outline" data-close>Batal</button><button type="submit" class="btn btn-primary">Simpan transaksi</button></div></form></div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
