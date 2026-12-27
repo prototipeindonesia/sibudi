@@ -1,6 +1,6 @@
 # SIBUDI — Sistem Buku Digital (Demo)
 
-Demo aplikasi web responsif untuk konsep SIBUDI berdasarkan materi referensi yang diberikan.
+Demo aplikasi web mobile-first dan responsif untuk konsep SIBUDI berdasarkan materi referensi yang diberikan.
 
 ## Cara menjalankan dari HP
 1. Ekstrak ZIP ini.
@@ -10,6 +10,8 @@ Demo aplikasi web responsif untuk konsep SIBUDI berdasarkan materi referensi yan
 5. Tunggu proses deploy, lalu buka URL GitHub Pages dari HP.
 
 ## Fitur demo
+- Navigasi bawah khusus HP: Beranda, Transaksi, Kantong, Paspor, dan Profil.
+- Halaman Profil untuk melihat dan mengubah data pribadi serta data usaha.
 - Dashboard ringkasan pemasukan, pengeluaran, arus kas, dan kebiasaan pencatatan.
 - Tambah transaksi dan pencarian/filter transaksi.
 - Tiga kantong: Usaha, Pribadi (prive), dan Cadangan.

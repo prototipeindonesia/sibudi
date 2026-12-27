@@ -49,6 +49,11 @@
         <article class="panel"><div class="panel-head"><div><h3>Aktivitas terbaru</h3><p>Transaksi yang baru dicatat</p></div><button class="text-btn" data-go="transactions">Lihat semua →</button></div><div class="activity-list" id="recentList"><div class="activity"><span class="activity-icon green">↙</span><div><b>Penjualan harian</b><small>Hari ini • Pemasukan</small></div><strong class="positive">+ Rp 750.000</strong></div><div class="activity"><span class="activity-icon orange">↗</span><div><b>Pembelian bahan baku</b><small>Kemarin • Operasional</small></div><strong>- Rp 325.000</strong></div><div class="activity"><span class="activity-icon blue">↙</span><div><b>Pesanan pelanggan</b><small>24 Des • Pemasukan</small></div><strong class="positive">+ Rp 1.200.000</strong></div></div></article>
         <article class="panel insight-panel"><div class="insight-icon">✦</div><div><span class="eyebrow">INSIGHT SIBUDI</span><h3>Pisahkan uang pribadi dan usaha</h3><p>Pengambilan pemilik sebaiknya dicatat di Kantong Pribadi, bukan sebagai biaya operasional. Dengan begitu, kondisi usaha lebih mudah dibaca.</p><button class="text-btn" data-go="wallets">Pelajari tiga kantong →</button></div></article>
       </div>
+
+      <div class="quick-links">
+        <button class="quick-link" data-go="evidence"><span>▤</span><b>Bukti transaksi</b><small>Dokumentasi & validasi</small><i>›</i></button>
+        <button class="quick-link" data-go="readiness"><span>◈</span><b>Analisis kesiapan</b><small>Simulasi kondisi modal</small><i>›</i></button>
+      </div>
     </section>
 
     <section class="page" id="page-transactions">
@@ -88,11 +93,60 @@
       <article class="panel"><div class="panel-head"><div><h3>Parameter usaha</h3><p>Ubah asumsi untuk melihat simulasi</p></div></div><div class="range-field"><div><label for="salesRange">Perubahan penjualan</label><b id="salesVal">0%</b></div><input type="range" id="salesRange" min="-50" max="30" value="0"><div class="range-labels"><span>-50%</span><span>+30%</span></div></div><div class="range-field"><div><label for="costRange">Kenaikan biaya bahan baku</label><b id="costVal">0%</b></div><input type="range" id="costRange" min="0" max="50" value="0"><div class="range-labels"><span>0%</span><span>+50%</span></div></div><div class="range-field"><div><label for="installment">Rencana cicilan per bulan</label><b id="installmentVal">Rp 500.000</b></div><input type="range" id="installment" min="0" max="3000000" step="100000" value="500000"><div class="range-labels"><span>Rp 0</span><span>Rp 3 jt</span></div></div><div class="simulation-result"><span>Estimasi kas setelah cicilan</span><strong id="afterInstallment">Rp 4.670.000</strong><small id="simulationNote">Arus kas simulasi masih positif.</small></div></article></div>
       <div class="content-grid"><article class="panel"><h3>Aspek yang dianalisis</h3><div class="analysis-list"><div><span>Stabilitas arus kas</span><div class="mini-track"><i style="width:82%"></i></div><b>82%</b></div><div><span>Pola pemasukan</span><div class="mini-track"><i style="width:75%"></i></div><b>75%</b></div><div><span>Biaya operasional</span><div class="mini-track"><i style="width:70%"></i></div><b>70%</b></div><div><span>Kelengkapan bukti</span><div class="mini-track"><i style="width:76%"></i></div><b>76%</b></div></div></article><article class="panel insight-panel"><div class="insight-icon">✦</div><div><span class="eyebrow">REKOMENDASI</span><h3>Perbaiki pencatatan sebelum mengajukan</h3><p>Pastikan arus kas, kewajiban berjalan, dan pengambilan pribadi tercatat. Simulasi ini bukan persetujuan kredit atau penilaian kelayakan dari lembaga keuangan.</p><button class="text-btn" data-go="transactions">Lengkapi transaksi →</button></div></article></div>
     </section>
+
+    <section class="page" id="page-profile">
+      <div class="page-intro"><div><span class="eyebrow">AKUN & IDENTITAS</span><h2>Profil saya</h2><p>Kelola informasi pemilik dan data usaha.</p></div><button class="btn btn-primary" id="editProfileBtn">✎ Edit profil</button></div>
+      <article class="profile-hero">
+        <div class="profile-avatar" id="profileInitials">AR</div>
+        <div class="profile-hero-copy"><span class="pill light">PEMILIK USAHA</span><h2 id="profileNameHeading">Andi Retail</h2><p id="profileBusinessHeading">Pemilik • Usaha Mikro</p></div>
+        <span class="profile-verified">✓ Profil demo</span>
+      </article>
+      <div class="profile-section-title"><div><h3>Data pribadi</h3><p>Informasi pemilik akun SIBUDI</p></div></div>
+      <div class="profile-data-grid">
+        <article class="profile-data-card"><span>Nama lengkap</span><b id="profileFullName">Andi Retail</b></article>
+        <article class="profile-data-card"><span>Nomor telepon</span><b id="profilePhone">08xx-xxxx-xxxx</b></article>
+        <article class="profile-data-card"><span>Email</span><b id="profileEmail">andi@email.com</b></article>
+        <article class="profile-data-card"><span>Alamat</span><b id="profileAddress">Palopo, Sulawesi Selatan</b></article>
+      </div>
+      <div class="profile-section-title"><div><h3>Data usaha</h3><p>Identitas dan informasi kegiatan usaha</p></div></div>
+      <div class="profile-data-grid">
+        <article class="profile-data-card"><span>Nama usaha</span><b id="profileBusinessName">Andi Retail</b></article>
+        <article class="profile-data-card"><span>Jenis usaha</span><b id="profileBusinessType">Perdagangan eceran</b></article>
+        <article class="profile-data-card"><span>Skala usaha</span><b id="profileScale">Usaha Mikro</b></article>
+        <article class="profile-data-card"><span>Lokasi usaha</span><b id="profileBusinessAddress">Palopo</b></article>
+      </div>
+      <div class="profile-section-title"><div><h3>Data & preferensi</h3><p>Informasi penyimpanan dan pengaturan aplikasi</p></div></div>
+      <article class="panel profile-settings">
+        <div class="setting-row"><span class="setting-icon">▤</span><div><b>Data transaksi</b><small id="profileTransactionCount">0 catatan tersimpan di perangkat ini</small></div><span class="setting-arrow">›</span></div>
+        <div class="setting-row"><span class="setting-icon">◷</span><div><b>Pengingat pencatatan</b><small>Biasakan mencatat transaksi setiap hari</small></div><span class="setting-arrow">›</span></div>
+        <div class="setting-row"><span class="setting-icon">♧</span><div><b>Privasi data</b><small>Data demo tersimpan di browser perangkat ini</small></div><span class="setting-arrow">›</span></div>
+      </article>
+      <div class="profile-note">SIBUDI Demo v1.1 • Data profil di bawah merupakan contoh dan dapat diubah. Jangan masukkan data pribadi sensitif pada demo publik.</div>
+    </section>
+
     <footer class="footer">© 2026 SIBUDI • Sistem Buku Digital <span>Data demo • Bukan layanan keuangan atau keputusan kredit</span></footer>
   </main>
 </div>
 
 <div class="modal-backdrop" id="transactionModal"><div class="modal"><div class="modal-head"><div><span class="eyebrow">CATAT SEKARANG</span><h2>Tambah transaksi</h2></div><button class="close-btn" data-close>×</button></div><form id="transactionForm"><label>Nama transaksi<input name="name" required placeholder="Contoh: Penjualan hari ini"></label><div class="form-two"><label>Jenis<select name="type"><option value="in">Pemasukan</option><option value="out">Pengeluaran</option></select></label><label>Kantong<select name="wallet"><option value="usaha">Kantong Usaha</option><option value="pribadi">Kantong Pribadi (prive)</option><option value="cadangan">Kantong Cadangan</option></select></label></div><div class="form-two"><label>Kategori<select name="category"><option>Penjualan</option><option>Modal</option><option>Bahan baku</option><option>Operasional</option><option>Prive</option><option>Cadangan</option><option>Lainnya</option></select></label><label>Nominal (Rp)<input name="amount" type="number" min="1" required placeholder="750000"></label></div><label>Tanggal<input name="date" type="date" id="txDate" required></label><label>Status bukti<select name="evidence"><option value="self">Catatan mandiri</option><option value="proof">Bukti pendukung</option><option value="confirmed">Terkonfirmasi</option></select></label><div class="modal-actions"><button type="button" class="btn btn-outline" data-close>Batal</button><button type="submit" class="btn btn-primary">Simpan transaksi</button></div></form></div></div>
+
+<div class="modal-backdrop" id="profileModal"><div class="modal"><div class="modal-head"><div><span class="eyebrow">INFORMASI AKUN</span><h2>Edit profil</h2></div><button class="close-btn" data-profile-close>×</button></div><form id="profileForm">
+<label>Nama lengkap<input name="name" id="editName" required></label>
+<div class="form-two"><label>Nomor telepon<input name="phone" id="editPhone" placeholder="08xxxxxxxxxx"></label><label>Email<input name="email" id="editEmail" type="email" placeholder="nama@email.com"></label></div>
+<label>Alamat pemilik<input name="address" id="editAddress"></label>
+<label>Nama usaha<input name="businessName" id="editBusinessName" required></label>
+<div class="form-two"><label>Jenis usaha<input name="businessType" id="editBusinessType"></label><label>Skala usaha<select name="scale" id="editScale"><option>Usaha Mikro</option><option>Usaha Kecil</option><option>Usaha Menengah</option></select></label></div>
+<label>Lokasi usaha<input name="businessAddress" id="editBusinessAddress"></label>
+<div class="modal-actions"><button type="button" class="btn btn-outline" data-profile-close>Batal</button><button type="submit" class="btn btn-primary">Simpan profil</button></div>
+</form></div></div>
+<nav class="bottom-nav" aria-label="Navigasi utama">
+  <button class="bottom-item active" data-page="dashboard"><span>⌂</span><small>Beranda</small></button>
+  <button class="bottom-item" data-page="transactions"><span>⇄</span><small>Transaksi</small></button>
+  <button class="bottom-item" data-page="wallets"><span>▣</span><small>Kantong</small></button>
+  <button class="bottom-item" data-page="passport"><span>▧</span><small>Paspor</small></button>
+  <button class="bottom-item" data-page="profile"><span>●</span><small>Profil</small></button>
+</nav>
+
 <div class="toast" id="toast"></div>
 <script src="app.js"></script>
 </body></html>
